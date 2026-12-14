@@ -1,2 +1,3 @@
+# Keep compiled bytecode out of the entry snapshot.
 __pycache__/
 *.pyc
